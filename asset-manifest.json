@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-form-validation/static/css/main.35153815.css",
+    "main.js": "/react-form-validation/static/js/main.d61201cc.js",
+    "index.html": "/react-form-validation/index.html",
+    "main.35153815.css.map": "/react-form-validation/static/css/main.35153815.css.map",
+    "main.d61201cc.js.map": "/react-form-validation/static/js/main.d61201cc.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.35153815.css",
+    "static/js/main.d61201cc.js"
+  ]
+}
